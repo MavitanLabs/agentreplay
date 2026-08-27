@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+agentreplay/__init__.py
+agentreplay/cli.py
+agentreplay/core.py
+agentreplay.egg-info/PKG-INFO
+agentreplay.egg-info/SOURCES.txt
+agentreplay.egg-info/dependency_links.txt
+agentreplay.egg-info/entry_points.txt
+agentreplay.egg-info/top_level.txt
+tests/test_agentreplay.py
